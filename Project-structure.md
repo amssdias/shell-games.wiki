@@ -1,7 +1,6 @@
-# Welcome to the shell-games wiki!
+# Folders
 
 In this wiki we will simple explain the structure of this project. I am following a MVC structure.
-
 
 ## Model
 
