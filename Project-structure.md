@@ -12,8 +12,7 @@ This folder is to store the databases we will use. For now we only can store on:
 
 This is where all our games are, each of them independent but all inherited from a `Game` class
 
-![image](https://user-images.githubusercontent.com/63052700/220743283-7f200c7d-39de-49a4-94c9-8e03bd3c5a2d.png)
-
+![](https://github.com/amssdias/shell-games/blob/master/img/games_diagram.png)
 
 ## Main
 
